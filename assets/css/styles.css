@@ -1,0 +1,163 @@
+*{
+    margin: 0;
+}
+
+body{
+   background-color: #fca001;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    color: #fff;
+}
+
+main{
+    max-width: 900px;
+    text-align: center;
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 10px 10px 0px rgba(0,0,0,0.15); 
+    border: 4px solid #333;
+}
+
+.icon{
+    width: 300px;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: transform 0.2s;
+}
+
+.icon:hover{
+    transform: scale(1.02);
+}
+
+.stickers-selector{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+
+.sticker-card{
+    border: 2px solid #013f8c;
+    padding: 15px;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: inset 0 0 15px rgba(1, 63, 140, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.sticker-card img{
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    border: 2px solid #333;
+}
+
+input[type="number"] {
+    width: 70px;
+    padding: 10px;
+    border: 3px solid #fca001;
+    border-radius: 4px;
+    font-size: 18px;
+    text-align: center;
+    color: #333;
+}
+
+.checker-btn{
+    background-color: #fca001;
+    color: #333;
+    padding: 15px 30px;
+    border: 4px solid #333;
+    border-radius: 10px;
+    font-size: 20px;
+    font-family: 'Impact', sans-serif;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.2s;
+    margin: 30px 0;
+    text-shadow: 1px 1px 0 #fff;
+}
+
+
+
+.checker-btn:hover{
+    background-color: #013f8c;
+    color: white;
+    transform: scale(1.05);
+    text-shadow: 1px 1px 0 #333;
+}
+
+.checker-btn:active{
+    transform: translateY(0);
+    opacity: 0.9;
+}
+
+#result{
+    font-size: 24px;
+    color: #333;
+    margin-top: 20px;
+    text-transform: uppercase;
+}
+
+.password-section{
+    margin-top: 50px;
+    padding: 20px;
+    border-top: 5px dashed #333;
+    background-color: #fcf3cf;
+    border-radius: 10px;}
+
+    .password-section h3{
+    color: #013f8c;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+.selects{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.selects select{
+    padding: 10px;
+    font-size: 20px;
+    border: 3px solid #333;
+    border-radius: 5px;
+    background-color: white;
+    cursor: pointer;
+    color: #fca001;
+}
+
+#btn-pass{
+    background-color: #333;
+    color: #fca001;
+    padding: 10px 40px;
+    border: none;
+    font-size: 18px;
+    text-transform: uppercase;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+#btn-pass:hover{
+    background-color: #fca001;
+    color: #333;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+#pass-result {
+    margin-top: 15px;
+    font-size: 20px;
+    min-height: 24px;
+    color: #d35400;
+}
+
